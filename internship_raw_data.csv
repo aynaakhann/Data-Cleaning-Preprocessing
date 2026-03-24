@@ -1,0 +1,131 @@
+Name,Age,Gender,Education,Skills,Experience,GPA,Applied_Role
+Sara,20,Female,MS,Excel,1,3.84,Data Scientist
+Sara,24,Female,BS,Python,0,2.55,Data Scientist
+Ali,24,Male,,"Python, SQL",1,3.12,ML Engineer
+Ali,21,Female,BBA,SQL,1,2.54,ML Engineer
+Sara,20,Female,BS,SQL,2,3.51,Data Analyst
+Fatima,24,Male,MBA,Python,2,4.07,Data Scientist
+Zain,24,Male,BS,Python,1,3.93,Data Analyst
+Ayesha,20,Female,BBA,"Python, SQL",2,2.41,ML Engineer
+Ayesha,,Female,BS,"Excel, Power BI",1,3.34,Data Analyst
+Ahmed,23,Female,BBA,"Excel, Power BI",1,3.71,Data Analyst
+Ayesha,20,Female,MBA,SQL,0,2.53,Data Scientist
+Zain,21,Female,MBA,"Python, SQL",1,2.66,Data Analyst
+Usman,,Female,,"Python, SQL",2,2.55,Data Analyst
+Fatima,20,Male,BS,Excel,1,3.98,ML Engineer
+Sara,23,Female,,"Python, SQL",2,4.43,Data Analyst
+Sara,,Female,BBA,Python,2,3.09,ML Engineer
+Ali,,Female,,Excel,0,4.18,ML Engineer
+Ayesha,21,Female,MS,"Excel, Power BI",0,3.5,ML Engineer
+Ali,20,Female,BBA,Excel,0,2.6,Data Scientist
+Sara,20,Female,BS,"Excel, Power BI",1,2.32,ML Engineer
+Ahmed,22,Female,MS,"Excel, Power BI",1,3.78,ML Engineer
+Zain,23,Female,BS,Excel,1,2.16,Data Analyst
+Ayesha,24,Male,BS,Python,0,2.57,Data Analyst
+Zain,20,Male,BBA,"Python, SQL",1,3.35,Data Scientist
+Fatima,21,Female,MBA,Excel,0,2.24,ML Engineer
+Zain,23,Female,MBA,Python,0,2.15,Data Scientist
+Zain,20,Male,MS,Excel,3,2.35,Data Analyst
+Usman,23,Male,BS,"Python, SQL",0,2.13,Data Scientist
+Ali,20,Male,MS,"Python, SQL",3,3.2,ML Engineer
+Ali,21,Female,BS,"Python, SQL",2,4.32,ML Engineer
+Usman,23,Female,MS,Excel,2,2.54,Data Analyst
+Ali,,Female,BS,Python,3,3.26,Data Scientist
+Ahmed,20,Male,MS,Python,0,3.69,Data Analyst
+Hira,20,Male,,"Excel, Power BI",0,3.55,ML Engineer
+Zain,22,Male,BBA,Excel,2,2.99,Data Scientist
+Usman,23,Female,BS,Python,3,3.55,Data Scientist
+Sara,20,Male,,SQL,1,4.33,Data Analyst
+Ayesha,22,Female,MS,"Python, SQL",2,3.53,Data Scientist
+Ali,,Female,BS,Excel,2,2.29,Data Analyst
+Ahmed,22,Female,,Excel,2,2.51,Data Scientist
+Usman,24,Female,BBA,Python,0,3.59,ML Engineer
+Ali,20,Female,MS,SQL,1,3.85,Data Scientist
+Hira,24,Male,BS,Python,1,3.36,ML Engineer
+Ahmed,23,Male,BS,SQL,2,4.25,Data Analyst
+Zain,21,Male,BS,SQL,3,4.43,Data Scientist
+Ahmed,21,Male,MS,"Python, SQL",0,2.45,ML Engineer
+Hira,,Male,BBA,Excel,0,2.96,Data Analyst
+Fatima,21,Male,MBA,SQL,2,4.05,Data Analyst
+Ayesha,20,Male,MBA,SQL,2,4.16,ML Engineer
+Zain,,Female,,SQL,0,2.29,ML Engineer
+Ahmed,24,Female,BS,Python,3,2.86,ML Engineer
+Hira,24,Male,MBA,"Excel, Power BI",1,2.64,Data Scientist
+Hira,20,Male,BBA,"Python, SQL",0,4.37,ML Engineer
+Zain,,Male,BBA,"Excel, Power BI",2,3.67,ML Engineer
+Hira,,Female,,Excel,1,3.05,ML Engineer
+Ahmed,24,Female,MBA,"Excel, Power BI",0,2.76,Data Analyst
+Hira,24,Female,MBA,"Python, SQL",3,3.69,Data Scientist
+Fatima,,Male,BS,SQL,2,2.23,Data Analyst
+Usman,21,Male,MS,Python,0,2.61,ML Engineer
+Sara,23,Female,,Excel,3,3.24,Data Analyst
+Ahmed,,Male,BS,"Python, SQL",1,2.44,Data Scientist
+Fatima,20,Male,BS,"Python, SQL",1,4,Data Scientist
+Zain,23,Female,,"Python, SQL",1,3.86,ML Engineer
+Fatima,22,Male,BBA,"Excel, Power BI",3,3.57,ML Engineer
+Fatima,20,Female,MS,SQL,2,2.8,Data Scientist
+Sara,21,Male,MS,"Python, SQL",1,3.77,Data Analyst
+Hira,23,Female,,"Python, SQL",3,2.16,ML Engineer
+Hira,24,Male,,"Python, SQL",3,2.01,ML Engineer
+Usman,23,Female,,"Excel, Power BI",1,3.22,ML Engineer
+Hira,23,Male,MBA,SQL,3,3.81,ML Engineer
+Ahmed,24,Male,MBA,"Excel, Power BI",0,2.21,ML Engineer
+Ahmed,23,Male,BS,SQL,3,2.82,ML Engineer
+Zain,22,Female,BBA,"Python, SQL",2,4.09,ML Engineer
+Ali,,Male,BBA,Excel,0,3.95,Data Scientist
+Ali,20,Male,MS,Python,1,2.6,ML Engineer
+Sara,24,Male,MBA,SQL,2,2.42,Data Scientist
+Sara,21,Female,BS,"Excel, Power BI",0,4.32,Data Scientist
+Hira,23,Male,BS,"Excel, Power BI",1,2.25,ML Engineer
+Sara,24,Male,BBA,"Excel, Power BI",3,3.65,Data Analyst
+Zain,20,Female,MBA,Python,3,4.4,Data Scientist
+Fatima,,Male,MBA,Excel,2,3.54,Data Scientist
+Fatima,23,Female,,SQL,2,4.13,Data Analyst
+Usman,23,Male,MBA,"Excel, Power BI",3,2.84,ML Engineer
+Zain,21,Female,MS,SQL,2,2.85,Data Scientist
+Usman,24,Male,,Excel,0,2.6,ML Engineer
+Fatima,24,Male,MBA,"Python, SQL",3,3.98,Data Analyst
+Usman,21,Female,MS,SQL,2,3.18,Data Scientist
+Zain,23,Female,BBA,"Python, SQL",2,2.77,Data Analyst
+Sara,,Male,BBA,Python,1,2.48,Data Scientist
+Fatima,22,Female,BS,Excel,2,2.57,Data Analyst
+Usman,20,Male,BBA,Python,0,3.38,Data Scientist
+Ahmed,,Female,BS,Python,2,3.17,ML Engineer
+Zain,21,Male,BBA,"Python, SQL",0,4.06,ML Engineer
+Fatima,20,Male,MS,Excel,2,2.21,Data Analyst
+Sara,24,Female,,"Excel, Power BI",1,3.94,ML Engineer
+Fatima,23,Female,,"Python, SQL",2,3.42,Data Analyst
+Sara,21,Male,BBA,Python,1,2.6,Data Scientist
+Sara,21,Male,MBA,"Python, SQL",3,2.73,Data Analyst
+Usman,,Female,MBA,Python,1,4.31,Data Scientist
+Ayesha,23,Male,,Excel,1,4.27,Data Analyst
+Sara,20,Male,BBA,"Excel, Power BI",2,3.1,ML Engineer
+Usman,,Female,BBA,"Excel, Power BI",3,3.09,Data Scientist
+Ali,23,Female,,SQL,0,2.23,Data Scientist
+Ali,,Female,,Python,1,3.18,Data Scientist
+Fatima,22,Male,,"Python, SQL",3,4.42,ML Engineer
+Zain,23,Female,BBA,Python,1,2.82,Data Scientist
+Fatima,22,Female,,Python,3,2.22,ML Engineer
+Zain,20,Female,,Python,3,3.03,Data Analyst
+Zain,24,Female,MBA,Python,1,2.67,Data Analyst
+Usman,23,Female,BS,Python,1,3.77,ML Engineer
+Ali,24,Female,BS,Excel,0,3.15,Data Analyst
+Ahmed,23,Female,,SQL,3,4.09,ML Engineer
+Ayesha,23,Male,MBA,Excel,1,4.16,ML Engineer
+Hira,22,Female,BS,SQL,2,4.09,Data Scientist
+Fatima,21,Female,,"Python, SQL",2,2.83,Data Scientist
+Hira,23,Female,MS,Excel,3,2.58,ML Engineer
+Ali,22,Female,MBA,"Python, SQL",1,3.24,Data Analyst
+Ahmed,24,Female,BS,"Python, SQL",0,3.31,ML Engineer
+Ali,,Male,MBA,Excel,0,3.17,ML Engineer
+Zain,24,Female,BS,SQL,3,4.39,Data Scientist
+Sara,20,Female,MS,Excel,1,3.84,Data Scientist
+Sara,24,Female,BS,Python,0,2.55,Data Scientist
+Ali,24,Male,,"Python, SQL",1,3.12,ML Engineer
+Ali,21,Female,BBA,SQL,1,2.54,ML Engineer
+Sara,20,Female,BS,SQL,2,3.51,Data Analyst
+Fatima,24,Male,MBA,Python,2,4.07,Data Scientist
+Zain,24,Male,BS,Python,1,3.93,Data Analyst
+Ayesha,20,Female,BBA,"Python, SQL",2,2.41,ML Engineer
+Ayesha,,Female,BS,"Excel, Power BI",1,3.34,Data Analyst
+Ahmed,23,Female,BBA,"Excel, Power BI",1,3.71,Data Analyst

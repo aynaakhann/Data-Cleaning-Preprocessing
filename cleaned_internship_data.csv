@@ -1,0 +1,99 @@
+Name,Age,Gender,Education,Skills,Experience,GPA,Applied_Role,Skill_Count
+Sara,20.0,female,ms,excel,1,3.84,data scientist,1
+Sara,24.0,female,bs,python,0,2.55,data scientist,1
+Ali,24.0,male,bs,"python, sql",1,3.12,ml engineer,2
+Ali,21.0,female,bba,sql,1,2.54,ml engineer,1
+Sara,20.0,female,bs,sql,2,3.51,data analyst,1
+Zain,24.0,male,bs,python,1,3.93,data analyst,1
+Ayesha,20.0,female,bba,"python, sql",2,2.41,ml engineer,2
+Ayesha,22.06422018348624,female,bs,"excel, power bi",1,3.34,data analyst,2
+Ahmed,23.0,female,bba,"excel, power bi",1,3.71,data analyst,2
+Ayesha,20.0,female,mba,sql,0,2.53,data scientist,1
+Zain,21.0,female,mba,"python, sql",1,2.66,data analyst,2
+Usman,22.06422018348624,female,bs,"python, sql",2,2.55,data analyst,2
+Fatima,20.0,male,bs,excel,1,3.98,ml engineer,1
+Sara,22.06422018348624,female,bba,python,2,3.09,ml engineer,1
+Ayesha,21.0,female,ms,"excel, power bi",0,3.5,ml engineer,2
+Ali,20.0,female,bba,excel,0,2.6,data scientist,1
+Sara,20.0,female,bs,"excel, power bi",1,2.32,ml engineer,2
+Ahmed,22.0,female,ms,"excel, power bi",1,3.78,ml engineer,2
+Zain,23.0,female,bs,excel,1,2.16,data analyst,1
+Ayesha,24.0,male,bs,python,0,2.57,data analyst,1
+Zain,20.0,male,bba,"python, sql",1,3.35,data scientist,2
+Fatima,21.0,female,mba,excel,0,2.24,ml engineer,1
+Zain,23.0,female,mba,python,0,2.15,data scientist,1
+Zain,20.0,male,ms,excel,3,2.35,data analyst,1
+Usman,23.0,male,bs,"python, sql",0,2.13,data scientist,2
+Ali,20.0,male,ms,"python, sql",3,3.2,ml engineer,2
+Usman,23.0,female,ms,excel,2,2.54,data analyst,1
+Ali,22.06422018348624,female,bs,python,3,3.26,data scientist,1
+Ahmed,20.0,male,ms,python,0,3.69,data analyst,1
+Hira,20.0,male,bs,"excel, power bi",0,3.55,ml engineer,2
+Zain,22.0,male,bba,excel,2,2.99,data scientist,1
+Usman,23.0,female,bs,python,3,3.55,data scientist,1
+Ayesha,22.0,female,ms,"python, sql",2,3.53,data scientist,2
+Ali,22.06422018348624,female,bs,excel,2,2.29,data analyst,1
+Ahmed,22.0,female,bs,excel,2,2.51,data scientist,1
+Usman,24.0,female,bba,python,0,3.59,ml engineer,1
+Ali,20.0,female,ms,sql,1,3.85,data scientist,1
+Hira,24.0,male,bs,python,1,3.36,ml engineer,1
+Ahmed,21.0,male,ms,"python, sql",0,2.45,ml engineer,2
+Hira,22.06422018348624,male,bba,excel,0,2.96,data analyst,1
+Zain,22.06422018348624,female,bs,sql,0,2.29,ml engineer,1
+Ahmed,24.0,female,bs,python,3,2.86,ml engineer,1
+Hira,24.0,male,mba,"excel, power bi",1,2.64,data scientist,2
+Zain,22.06422018348624,male,bba,"excel, power bi",2,3.67,ml engineer,2
+Hira,22.06422018348624,female,bs,excel,1,3.05,ml engineer,1
+Ahmed,24.0,female,mba,"excel, power bi",0,2.76,data analyst,2
+Hira,24.0,female,mba,"python, sql",3,3.69,data scientist,2
+Fatima,22.06422018348624,male,bs,sql,2,2.23,data analyst,1
+Usman,21.0,male,ms,python,0,2.61,ml engineer,1
+Sara,23.0,female,bs,excel,3,3.24,data analyst,1
+Ahmed,22.06422018348624,male,bs,"python, sql",1,2.44,data scientist,2
+Fatima,20.0,male,bs,"python, sql",1,4.0,data scientist,2
+Zain,23.0,female,bs,"python, sql",1,3.86,ml engineer,2
+Fatima,22.0,male,bba,"excel, power bi",3,3.57,ml engineer,2
+Fatima,20.0,female,ms,sql,2,2.8,data scientist,1
+Sara,21.0,male,ms,"python, sql",1,3.77,data analyst,2
+Hira,23.0,female,bs,"python, sql",3,2.16,ml engineer,2
+Hira,24.0,male,bs,"python, sql",3,2.01,ml engineer,2
+Usman,23.0,female,bs,"excel, power bi",1,3.22,ml engineer,2
+Hira,23.0,male,mba,sql,3,3.81,ml engineer,1
+Ahmed,24.0,male,mba,"excel, power bi",0,2.21,ml engineer,2
+Ahmed,23.0,male,bs,sql,3,2.82,ml engineer,1
+Ali,22.06422018348624,male,bba,excel,0,3.95,data scientist,1
+Ali,20.0,male,ms,python,1,2.6,ml engineer,1
+Sara,24.0,male,mba,sql,2,2.42,data scientist,1
+Hira,23.0,male,bs,"excel, power bi",1,2.25,ml engineer,2
+Sara,24.0,male,bba,"excel, power bi",3,3.65,data analyst,2
+Fatima,22.06422018348624,male,mba,excel,2,3.54,data scientist,1
+Usman,23.0,male,mba,"excel, power bi",3,2.84,ml engineer,2
+Zain,21.0,female,ms,sql,2,2.85,data scientist,1
+Usman,24.0,male,bs,excel,0,2.6,ml engineer,1
+Fatima,24.0,male,mba,"python, sql",3,3.98,data analyst,2
+Usman,21.0,female,ms,sql,2,3.18,data scientist,1
+Zain,23.0,female,bba,"python, sql",2,2.77,data analyst,2
+Sara,22.06422018348624,male,bba,python,1,2.48,data scientist,1
+Fatima,22.0,female,bs,excel,2,2.57,data analyst,1
+Usman,20.0,male,bba,python,0,3.38,data scientist,1
+Ahmed,22.06422018348624,female,bs,python,2,3.17,ml engineer,1
+Fatima,20.0,male,ms,excel,2,2.21,data analyst,1
+Sara,24.0,female,bs,"excel, power bi",1,3.94,ml engineer,2
+Fatima,23.0,female,bs,"python, sql",2,3.42,data analyst,2
+Sara,21.0,male,bba,python,1,2.6,data scientist,1
+Sara,21.0,male,mba,"python, sql",3,2.73,data analyst,2
+Sara,20.0,male,bba,"excel, power bi",2,3.1,ml engineer,2
+Usman,22.06422018348624,female,bba,"excel, power bi",3,3.09,data scientist,2
+Ali,23.0,female,bs,sql,0,2.23,data scientist,1
+Ali,22.06422018348624,female,bs,python,1,3.18,data scientist,1
+Zain,23.0,female,bba,python,1,2.82,data scientist,1
+Fatima,22.0,female,bs,python,3,2.22,ml engineer,1
+Zain,20.0,female,bs,python,3,3.03,data analyst,1
+Zain,24.0,female,mba,python,1,2.67,data analyst,1
+Usman,23.0,female,bs,python,1,3.77,ml engineer,1
+Ali,24.0,female,bs,excel,0,3.15,data analyst,1
+Fatima,21.0,female,bs,"python, sql",2,2.83,data scientist,2
+Hira,23.0,female,ms,excel,3,2.58,ml engineer,1
+Ali,22.0,female,mba,"python, sql",1,3.24,data analyst,2
+Ahmed,24.0,female,bs,"python, sql",0,3.31,ml engineer,2
+Ali,22.06422018348624,male,mba,excel,0,3.17,ml engineer,1
