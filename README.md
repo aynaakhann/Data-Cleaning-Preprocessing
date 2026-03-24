@@ -65,9 +65,9 @@ Basic visualizations were created to understand:
 ---
 
 ## Project Files
-- `internship_130_rows.csv` → Raw dataset  
+- `internship_raw_data.csv` → Raw dataset  
 - `cleaned_internship_data.csv` → Cleaned dataset  
-- `data_cleaning.ipynb` → Complete project workflow  
+- `Data_Cleaning_&_Preprocessing.ipynb` → Complete project workflow  
 
 ---
 
